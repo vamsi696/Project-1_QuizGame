@@ -166,7 +166,7 @@ function showResults() {
     } else if (scorePercent >= 50) {
         resultMessage.textContent = "Good effort! 🙂";
     } else {
-        resultMessage.textContent = "Better luck next time! 🙁";
+        resultMessage.textContent = "Study hard Good luck next time! 🙁";
     }
 
     progressBar.style.width = "100%";
